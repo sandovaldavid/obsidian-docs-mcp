@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "obsidian-docs-mcp",
   "description": "Hybrid semantic + keyword search over the official Obsidian Developer Docs and User Help documentation. Bundles the obsidian-docs-retriever skill and registers the obsidian-docs-mcp MCP server.",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "author": {
     "name": "David Sandoval",
     "email": "dev@sandovaldavid.com",
